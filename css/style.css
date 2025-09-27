@@ -1,0 +1,111 @@
+:root {
+  --bg: #f6f5f3;
+  --card: #ffffff;
+  --accent: #2b7a78;
+  --muted: #666;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: system-ui, Helvetica, Arial;
+  margin: 0;
+  background: var(--bg);
+  color: #222;
+}
+.container {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 16px;
+}
+.card {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  margin-bottom: 16px;
+}
+h1 {
+  margin: 0 0 12px 0;
+}
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+input {
+  display: block;
+  padding: 8px;
+  margin-top: 6px;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+.product {
+  border: 1px dashed #ddd;
+  padding: 10px;
+  border-radius: 6px;
+}
+.product h3 {
+  margin: 0 0 6px 0;
+}
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+.cart-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+small {
+  color: var(--muted);
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-danger {
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.center {
+  display: block;
+  margin: 10px auto 0 auto;
+}
+
+.left {
+  margin: 10px auto 0 auto;
+  float: left;
+  min-width: 148px;
+}
+.right {
+  margin: 10px auto 0 auto;
+  float: right;
+}

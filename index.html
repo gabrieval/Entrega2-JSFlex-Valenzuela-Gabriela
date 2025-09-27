@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simulador</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Catálogo de Productos</h1>
+
+        <!-- Formulario para agregar productos -->
+        <section class="card">
+            <h2>Agregar producto al catálogo</h2>
+            <form id="product-form">
+                <label>
+                    Nombre
+                    <input type="text" id="product-name" name="name" required>
+                </label>
+                <label>
+                    Precio
+                    <input type="number" id="product-price" name="price" required min="0" step="0.01">
+                </label>
+                <button type="submit" id="add-btn">Agregar al catálogo</button>
+            </form>
+        </section>
+
+        <!-- Catálogo -->
+        <section class="card">
+            <h2>Catálogo</h2>
+            <div id="catalog" class="grid"></div>
+        </section>
+
+        <!-- Carrito -->
+        <section class="card">
+            <h2>Carrito</h2>
+            <div id="cart-list"></div>
+            <div class="cart-footer">
+                <p>Total: <span id="cart-total">$0.00</span></p>
+                <button id="clear-cart">Vaciar carrito</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="./scripts/main.js"></script>
+</body>
+
+</html>
